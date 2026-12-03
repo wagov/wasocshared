@@ -2,16 +2,18 @@
 
 {{ date_index("docs/advisories", prefix="advisories/", expand=1, include=2) }}
 
-## WASOC - Recent Threat Activity (October 2026)
+## WASOC - Recent Threat Activity (November 2026)
 
-Based on recent global events, security teams should be focusing on the security controls of their perimeter - [Consider your cyber hygiene in light of global events](https://www.cyber.gov.au/about-us/view-all-content/news/consider-your-cyber-hygiene-light-global-events)
+Based on recent global events and the rapid exploitation of newly disclosed vulnerabilities, security teams should prioritise timely patching and ensure that internet-facing and perimeter systems are protected and are up to date - [Vulnerabilities are moving quickly, so patch, protect, prevent](https://www.cyber.gov.au/alert/vulnerabilities-are-moving-quickly-so-patch-protect-prevent)
 
 
 Recent WASOC advisories this month worth staying across include:
 
-- [PHP Critical Vulnerabilities named PHP2Shell](https://soc.cyber.wa.gov.au/advisories/20261022001-PHP2Shell-Critical-Vulnerabilities/)
+- [PHP Code Execution Vulnerability](https://soc.cyber.wa.gov.au//advisories/20261120001-PHP-Code-Execution-Vulnerability/)
 
-- [nodejs2shell - Critical Vulnerabilities](https://soc.cyber.wa.gov.au/advisories/20261026001-nodejs3shell-vulnerability/)
+- [ScreenConnect Supply Chain Compromise](https://soc.cyber.wa.gov.au//advisories/20261112003-ScreenConnect-SupplyChain-Compromise/)
+
+- [NGINX2Root Active Exploitation](https://soc.cyber.wa.gov.au//advisories/20261119001-NGINX2Root/)
 
 
 ## WASOC - General Advice
@@ -22,12 +24,12 @@ The WASOC has observed an increase in activity of AI-enabled campaigns targeting
 
 For more guidance the ACSC has guidance available here [Defensive AI Capabilities](https://www.cyber.gov.au/news/using-ai-to-strengthen-cyber-defence)
 
-**Security Hardening and AI Use & Risk Management** remains a focus for all organisations. Please refer to the below guides to ensure all external and internal sign-ins are appropriately monitored.
+**Security Hardening and AI Use & Risk Management** remains a focus for all organisations. Please refer to the below guides to ensure all external and internal identities are appropriately monitored.
 
-- [Security considerations for edge devices](https://www.cyber.gov.au/business-government/protecting-devices-systems/hardening-systems-applications/network-hardening/securing-edge-devices)
-
-- [Mitigation strategies for edge devices: Executive guidance](https://www.cyber.gov.au/business-government/protecting-devices-systems/hardening-systems-applications/network-hardening/securing-edge-devices/mitigation-strategies-for-edge-devices-executive-guidance)
+- [Updated guidance supports vendor talks on post-quantum cryptography](https://www.cyber.gov.au/news/updated-guidance-supports-vendor-talks-on-post-quantum-cryptography)
 
 - [Agentic AI harnesses](https://www.cyber.gov.au/business-government/secure-design/artificial-intelligence/agentic-ai-harnesses)
 
 - [Protect your organisation's AI services](https://www.cyber.gov.au/about-us/view-all-content/alerts-and-advisories/protect-your-organisations-ai-services)
+
+
