@@ -2,7 +2,7 @@
 
 ## Overview
 
-The WASOC has observed newly published updates from Cisco addressing one or more critical vulnerabilities affecting their products. Successful exploitation could allow an unauthenticated, remote attacker to obtain a remote VPN SSL connection with no authentication required.
+The WASOC has observed newly published updates from Cisco addressing one or more critical vulnerabilities affecting their products. Successful exploitation could allow an unauthenticated, remote attacker to obtain a remote VPN SSL connection with no authentication required. 
 
 This vulnerability is due to a logic error during user authentication. An attacker could exploit this vulnerability by authenticating with a password that could be rejected and leave a stale remote access VPN authentication handle. A successful exploit could allow the attacker to reuse the remote access VPN authentication handle and connect with no authentication.
 
