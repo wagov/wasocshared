@@ -2,7 +2,7 @@
 
 ## Overview
 
-The WASOC has been made aware a critical authentication bypass vulnerability in Keycloak.
+The WASOC has been made aware of a critical authentication bypass vulnerability in Keycloak.
 
 The vulnerability affects deployments configured with external identity brokering. A remote attacker with a valid brokered account could exploit the flaw to bypass authentication and impersonate arbitrary local users, including realm administrators, without requiring the victim's password or multi-factor authentication (MFA).
 
